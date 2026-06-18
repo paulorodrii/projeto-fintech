@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTech Control</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-slate-950 text-white">
+
+    <div class="container mx-auto p-5">
+
+        <!-- Cabeçalho -->
+        <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+
+            <div>
+                <h1 class="text-4xl font-bold text-emerald-400">
+                    FinTech Control
+                </h1>
+
+                <p class="text-slate-400 mt-2">
+                    Controle seus gastos e acompanhe suas finanças.
+                </p>
+            </div>
+
+            <button class="bg-emerald-500 px-5 py-3 rounded-lg font-bold mt-4 md:mt-0 hover:bg-emerald-600">
+                + Adicionar Gasto
+            </button>
+
+        </div>
+
+        <!-- Parte Principal -->
+        <div class="grid md:grid-cols-3 gap-5 mb-8">
+
+            <div class="card">
+                <p class="text-slate-400">Saldo Atual</p>
+                <h2 class="text-3xl font-bold mt-2">R$ 5.250,00</h2>
+                <p class="text-emerald-400 text-sm">+12% este mês</p>
+            </div>
+
+            <div class="card">
+                <p class="text-slate-400">Receitas</p>
+                <h2 class="text-3xl font-bold mt-2">R$ 3.800,00</h2>
+                <p class="text-emerald-400 text-sm">Entrada mensal</p>
+            </div>
+
+            <div class="card">
+                <p class="text-slate-400">Despesas</p>
+                <h2 class="text-3xl font-bold mt-2">R$ 1.750,00</h2>
+                <p class="text-red-400 text-sm">Gastos do mês</p>
+            </div>
+
+        </div>
+
+        <!-- Conteudo -->
+        <div class="grid lg:grid-cols-2 gap-6">
+
+            <!-- Categorias -->
+            <div class="card">
+
+                <h2 class="text-xl font-bold mb-5">
+                    Gastos por Categoria
+                </h2>
+
+                <div class="mb-4">
+                    <div class="flex justify-between">
+                        <span>Alimentação</span>
+                        <span>R$ 450,00</span>
+                    </div>
+
+                    <div class="bar">
+                        <div class="bar-fill w-[70%]"></div>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <div class="flex justify-between">
+                        <span>Transporte</span>
+                        <span>R$ 300,00</span>
+                    </div>
+
+                    <div class="bar">
+                        <div class="bar-fill w-[45%]"></div>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <div class="flex justify-between">
+                        <span>Lazer</span>
+                        <span>R$ 250,00</span>
+                    </div>
+
+                    <div class="bar">
+                        <div class="bar-fill w-[35%]"></div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="flex justify-between">
+                        <span>Moradia</span>
+                        <span>R$ 750,00</span>
+                    </div>
+
+                    <div class="bar">
+                        <div class="bar-fill w-[90%]"></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Movimentacao -->
+            <div class="card">
+
+                <h2 class="text-xl font-bold mb-5">
+                    Últimas Movimentações
+                </h2>
+
+                <div class="transaction">
+                    <div>
+                        <p class="font-semibold">Supermercado</p>
+                        <small class="text-slate-400">Alimentação</small>
+                    </div>
+
+                    <span class="text-red-400 font-bold">
+                        - R$ 120,00
+                    </span>
+                </div>
+
+                <div class="transaction mt-4">
+                    <div>
+                        <p class="font-semibold">Salário</p>
+                        <small class="text-slate-400">Receita</small>
+                    </div>
+
+                    <span class="text-emerald-400 font-bold">
+                        + R$ 3.800,00
+                    </span>
+                </div>
+
+                <div class="transaction mt-4">
+                    <div>
+                        <p class="font-semibold">Uber</p>
+                        <small class="text-slate-400">Transporte</small>
+                    </div>
+
+                    <span class="text-red-400 font-bold">
+                        - R$ 35,00
+                    </span>
+                </div>
+
+                <div class="transaction mt-4">
+                    <div>
+                        <p class="font-semibold">Cinema</p>
+                        <small class="text-slate-400">Lazer</small>
+                    </div>
+
+                    <span class="text-red-400 font-bold">
+                        - R$ 60,00
+                    </span>
+                </div>
+
+                <button class="w-full mt-6 border border-emerald-500 text-emerald-400 py-3 rounded-lg hover:bg-emerald-500 hover:text-black">
+                    Ver Relatório Completo
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
